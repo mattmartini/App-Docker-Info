@@ -1,13 +1,13 @@
 package App::Docker::Info::Utils;
 
 use Dev::Util::Syntax;
-use Dev::Util       qw(::Const ::OS);
+use Dev::Util       qw( ::Const ::OS );
 use Dev::Util::File qw(read_list);
 
 use Exporter qw(import);
-use IPC::Cmd qw(can_run run);
+use IPC::Cmd qw( can_run run );
 use JSON::MaybeXS;
-use Term::ANSIColor qw(color colored :constants256 RESET);
+use Term::ANSIColor qw( color colored :constants256 RESET );
 
 use Data::Printer;
 

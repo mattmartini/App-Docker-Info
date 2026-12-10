@@ -6,7 +6,7 @@ use App::Docker::Info qw(::Utils);
 
 use Exporter qw(import);
 
-use IPC::Cmd qw[can_run run];
+use IPC::Cmd qw( can_run run );
 use Data::Printer;
 
 our $VERSION = version->declare("v0.21.0");
