@@ -44,7 +44,7 @@ is(
 $args = q{volume list --format='{{json .}}'};
 
 my $expected_volume_list_ref = ipc_run($args);
-my $volume_list_ref          = get_volume_list(0);
+my $volume_list_ref          = get_volume_list();
 
 # p $volume_list_ref;
 
@@ -85,6 +85,6 @@ stdout_is( \&display_volume_ids, $expected_display_ids,
 #         display_volume_ids           #
 #======================================#
 
-# display_volume_list();
+display_volume_list();
 
 done_testing;

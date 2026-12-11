@@ -89,7 +89,7 @@ sub display_params {
         my $fmt   = defined $param->{ fmt }   ? $param->{ fmt }   : "%s";
         my $val   = defined $param->{ val }   ? $param->{ val }   : q{};
         if ($cond) {
-            print colored( [$color], sprintf($fmt, $val) );
+            print colored( [$color], sprintf( $fmt, $val ) );
         }
     }
     return;

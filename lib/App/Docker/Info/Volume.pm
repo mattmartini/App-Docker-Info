@@ -28,15 +28,7 @@ sub get_volume_ids {
 }
 
 sub get_volume_list {
-    my $all = shift || 0;
-    my $args;
-
-    if ( $all == 1 ) {
-        $args = q{volume list -a --format='{{json .}}'};
-    }
-    else {
-        $args = q{volume list --format='{{json .}}'};
-    }
+    my $args = q{volume list --format='{{json .}}'};
 
     my $volumes_ref = pull_info($args);
     return $volumes_ref;
@@ -67,7 +59,6 @@ sub display_volume_ids {
     printf "%s\n", $_ for $ids_ref->@*;
     return;
 }
-
 
 # read each type of get, send thru filter to extract relevant data
 
